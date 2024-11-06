@@ -1,13 +1,15 @@
-# Spectrum Sweep screen
-Press `F` + `5 NOAA` to turn on the **Spectrum analyzer**.<br>
-The current VFO/Memory frequency will be the **_center frequency_** of the spectrum sweep
+Press `F` + `5 NOAA` to turn on the **Spectrum analyzer**.
 
-<img src="https://github.com/robang74/uv-k5-firmware-custom/blob/main/images/Spectrum.png" width=256 />
+The current `VFO`/Memory frequency will be the **_center frequency_** of the spectrum sweep
 
-Spectrum analyzer can also be used with [**ScnRng** mode](./Radio-operation#scan-frequency-range-function)<br>
-NOTE: in this mode blacklist is limited to 15 frequecies
+![Spectrum](images/tiny-spectrum.png)
+
+Spectrum analyzer can also be used with [**ScnRng** mode](Radio-operation#scan-frequency-range-function)
+
+> [!NOTE] in this mode blacklist is limited to 15 frequecies
 
 ##  Button functions
+
 * `1` / `7` - increases/decreases frequency step between consecutive bars
 * `4` - toggles the number of bars (channels) in the graph
 * `2` / `8` - increases/decreases frequency step size by which the graph is scrolled with UP/DOWN buttons
@@ -21,18 +23,24 @@ NOTE: in this mode blacklist is limited to 15 frequecies
 * `EXIT` - exits to a previous screen/function
 * `PTT` - switches screen to _**detail monitoring**_ of last received frequency (_see below_)
 
-# Detail Monitor screen
-<img src="https://github.com/robang74/uv-k5-firmware-custom/blob/main/images/Spectrum_LNA.png" width=256 />
+## Detail Monitor screen
+
+![Spectrum](images/spectrum-LNA.png)
 
 ##  Button functions
+
 * `M` - Scrolls through the parameters displayed at the bottom of the screen which can be adjusted with `UP` and `DOWN` buttons
-   * LNAs - Short Low Noise Amplifier
-   * LNA - Low Noise Amplifier
-   * PGA - Programmable Gain Amplifier
-   * IF - Intermediate Frequency
+   * `LNAs` - Short Low Noise Amplifier
+   * `LNA` - Low Noise Amplifier
+   * `PGA` - Programmable Gain Amplifier
+   * `IF` - Intermediate Frequency
 
 * `EXIT` - exits to the previous screen of the spectrum analyzer
 
-# Documentation
-* Instruction for the Spectrum Analyzer
-[QuanSheng.UV.K5.Spectrum.analyzer.guide.EN.pdf](https://github.com/egzumer/uv-k5-firmware-custom/files/13242741/QuanSheng.UV.K5.Spectrum.analyzer.guide.EN.pdf)
+## Documentation
+
+Instruction for the spectrum analyzer:
+
+* [spectrum-analyzer-guide.pdf](spectrum-analyzer-guide.pdf) 
+
+Source: [egzumer](https://github.com/egzumer/uv-k5-firmware-custom)
