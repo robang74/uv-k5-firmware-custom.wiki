@@ -27,7 +27,7 @@ done
 pdf_files=$(echo $md_files | sed -e "s,\.md,.pdf,g")
 
 printf "Unite all the PDF in a manual ..."
-pdfunite $pdf_files manual.pdf
+pdfunite $pdf_files custom-firmware-manual.pdf
 echo " done"
-du -ks manual.pdf
+du -ks custom-firmware-manual.pdf
 echo
