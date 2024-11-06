@@ -16,7 +16,7 @@ fi
 
 md_files="Home.md About.md Button-functions.md
 Flashing-the-firmware.md FM-broadcast-receiver.md
-Menu.md Radio-operation.md Spectrum-analyzer.md"
+Menu-operation.md Radio-operation.md Spectrum-analyzer.md"
 
 for i in $md_files; do
     printf "Creating $i.pdf ...";
