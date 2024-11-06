@@ -1,3 +1,5 @@
+## Spectrum analyzer
+
 Press `F` + `5 NOAA` to turn on the **Spectrum analyzer**.
 
 The current `VFO`/Memory frequency will be the **_center frequency_** of the spectrum sweep
@@ -7,6 +9,7 @@ The current `VFO`/Memory frequency will be the **_center frequency_** of the spe
 Spectrum analyzer can also be used with [**ScnRng** mode](Radio-operation#scan-frequency-range-function)
 
 > [!NOTE] in this mode blacklist is limited to 15 frequecies
+
 
 ##  Button functions
 
@@ -23,9 +26,11 @@ Spectrum analyzer can also be used with [**ScnRng** mode](Radio-operation#scan-f
 * `EXIT` - exits to a previous screen/function
 * `PTT` - switches screen to _**detail monitoring**_ of last received frequency (_see below_)
 
+
 ## Detail Monitor screen
 
 ![Spectrum](images/spectrum-LNA.png)
+
 
 ##  Button functions
 
@@ -36,6 +41,7 @@ Spectrum analyzer can also be used with [**ScnRng** mode](Radio-operation#scan-f
    * `IF` - Intermediate Frequency
 
 * `EXIT` - exits to the previous screen of the spectrum analyzer
+
 
 ## Documentation
 

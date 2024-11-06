@@ -1,3 +1,5 @@
+# Radio operation
+
 Radio display is split into upper VFO and lower VFO. You can change upper/lower selection by pressing `F` + `2 A/B` (or by long press `2 A/B`).
 
 Each VFO can operate independently of each other function in either frequency or channel mode. To switch modes select the desired VFO and press `F` + `3 VFO/MR` (or long press `3 VFO/MR`).
@@ -9,26 +11,30 @@ In the `frequency mode` you manually type in the frequency with the keypad. You 
 In the `channel mode` you can switch between saved memory channels. Memory channels can be added manually as mentioned before or with a computer with [`CHIRP`](https://github.com/armel/uvk5-chirp-driver).
 
 > [!WARNING]
-Do not use Quansheng CPS it overwrites custom settings.
+>
+> Do not use Quansheng CPS it overwrites custom settings.
+
 
 ## Status bar
 
 At the top of the screen, on the first line, appears the status bar. It displays many information. Here are some examples:
 
-| Screenshot | Description |
-| --- | --- |
-|![1](images/PS_DW_OP_LOCK_PERCENT_BAT.png) | PS means PowerSave is activated, DW means RxMode is set to MAIN TX / DUAL RX, VX means Vox is activated, OP means PTT is set to ONEPUSH, the lock icon means the keypad is locked and you see the battery percentage. |
-|![2](images/PS_DW_CL_LOCK_VOLTAGE_BAT.png) | PS means PowerSave is activated, DW means RxMode is set to MAIN TX / DUAL RX, VX means Vox is activated, CL means PTT is set to CLASSIC, the lock icon means the keypad is locked and you see the battery voltage. |
-|![3](images/PS_MO_OP_F_PERCENT_BAT.png) | PS means PowerSave is activated, MO means RxMode is set to MAIN ONLY, OP means PTT is set to ONEPUSH, the F icon in reverse video means the F function key is activated and you see the battery percentage. |
-|![4](images/MO_OP_BL_PERCENT_BAT.png) | MO means RxMode is set to MAIN ONLY, OP means PTT is set to ONEPUSH, the Light icon means the manual Backlight control is activated, and you see the battery percentage.  |
-|![5](images/CT_MO_OP_BL_PERCENT_BAT.png) | The RX timer on the left indicates how long it has been since you received a signal, OP means PTT is set to ONEPUSH, the Light icon means the manual Backlight control is activated and you see the battery percentage.   |
-|![6](images/SCAN_LIST_1.png) | The small 1 in reverse video and >< means you're currently scanning LIST 1, OP means PTT is set to ONEPUSH, the Light icon means the manual Backlight control is activated, and you see the battery percentage.  |
-|![7](images/SCAN_ALL.png) | The infinit icon means you're currently scanning ALL channels, MO means RxMode is set to MAIN ONLY, OP means PTT is set to ONEPUSH, the Light icon means the manual Backlight control is activated and you see the battery percentage.   |
+|.| Screenshot | Description |.|
+|:---:|:---:|:---:|:---:|
+| |![1](images/PS_DW_OP_LOCK_PERCENT_BAT.png) | PS means PowerSave is activated, DW means RxMode is set to MAIN TX / DUAL RX, VX means Vox is activated, OP means PTT is set to ONEPUSH, the lock icon means the keypad is locked and you see the battery percentage. | |
+| |![2](images/PS_DW_CL_LOCK_VOLTAGE_BAT.png) | PS means PowerSave is activated, DW means RxMode is set to MAIN TX / DUAL RX, VX means Vox is activated, CL means PTT is set to CLASSIC, the lock icon means the keypad is locked and you see the battery voltage. | |
+| |![3](images/PS_MO_OP_F_PERCENT_BAT.png) | PS means PowerSave is activated, MO means RxMode is set to MAIN ONLY, OP means PTT is set to ONEPUSH, the F icon in reverse video means the F function key is activated and you see the battery percentage. | |
+| |![4](images/MO_OP_BL_PERCENT_BAT.png) | MO means RxMode is set to MAIN ONLY, OP means PTT is set to ONEPUSH, the Light icon means the manual Backlight control is activated, and you see the battery percentage. | |
+| |![5](images/CT_MO_OP_BL_PERCENT_BAT.png) | The RX timer on the left indicates how long it has been since you received a signal, OP means PTT is set to ONEPUSH, the Light icon means the manual Backlight control is activated and you see the battery percentage. | |
+| |![6](images/SCAN_LIST_1.png) | The small 1 in reverse video and >< means you're currently scanning LIST 1, OP means PTT is set to ONEPUSH, the Light icon means the manual Backlight control is activated, and you see the battery percentage. | |
+| |![7](images/SCAN_ALL.png) | The infinit icon means you're currently scanning ALL channels, MO means RxMode is set to MAIN ONLY, OP means PTT is set to ONEPUSH, the Light icon means the manual Backlight control is activated and you see the battery percentage. | |
 
 > [!NOTE]
+>
 > About RxMode, MO means MAIN ONLY, DW means MAIN TX / DUAL RX, DWR means DUAL RX RESPOND and XB means CROSS BAND. 
 
-## About the FLock and TXLock menus
+
+## FLock and TXLock menus
 
 In the past, there were a few band plans in the F Lock menu to meet various requests: PMR 446, FRS/GMRS/MURS, etc. However, adding new F Lock options always took up a lot of memory: new options in the F Lock menu, storing frequencies (for specialists, these are uint32_t each time, so they are very memory-consuming), etc.
 
@@ -49,7 +55,8 @@ In a nutshell :
 
 Note that if a memory channel or VFO is outside the band plan and TXLock is ON, there will be a small padlock to the left of the name.
 
-## About the SetOff menu
+
+## SetOff menu
 
 The SetOff menu allows you to configure a timeout before your radio enters sleep mode. This delay can be set between 1 minute and 2 hours. If the SetOff option is set to OFF, the sleep mode will be disabled.
 
@@ -82,6 +89,7 @@ To exit sleep mode, you simply need to:
 
 As an example, I tested the sleep mode on two K5(8) radios with calibrated and fully charged batteries, using the same settings, frequencies, mode (DWR) and BatSav set to 1:5. The only difference was that one of the radios had sleep mode activated, while the other did not. After 36 hours of operation, the radio without sleep mode had only 20% battery remaining, while the one with sleep mode still had 60% battery.
 
+
 ## Frequency scanning
 
 To start a frequency scan switch a VFO in frequency mode. Set a start frequency. Set a frequency step (menu `Step`). Start scanning with [custom button scan function](Button-functions#custom-button-functions) or by long pressing the `* Scan` button.
@@ -99,6 +107,7 @@ To start a frequency scan switch a VFO in frequency mode. Set a start frequency.
 
 `ScnRng` function is also supported by spectrum analyzer. If you activated the function just start [spectrum analyzer](Spectrum-analyzer).
 
+
 ## Memory channels scanning
 
 To scan channels saved in the radio memory switch the VFO to Memory mode.
@@ -111,6 +120,7 @@ Note that, during scan, you can change scan list by toggle key 0 (List 0), 1 (Li
 
 Finally, you can exclude a memory channel during the scan with a long press on `M` button.
 
+
 ## Common frequency
 
 ### Channel scanning features
@@ -118,6 +128,7 @@ Finally, you can exclude a memory channel during the scan with a long press on `
 You can change the scan direction while scanning with `UP` and `DOWN` buttons.
 
 The scan can be stopped with the `EXIT` button, the search result will be ignored and frequency / channel will return to the one that was set before scan begun. Alternatively you can stop the scan with `PTT` or `MENU` button in which case the frequency / channel will be set to the last channel where transmission was found.
+
 
 ## Single frequency scanning 
 
@@ -129,9 +140,11 @@ You can also search only the DCS / CTCSS code for a frequency set on the main VF
 
 There is another option of DCS / CTCSS code scanning. Choose desired frequency or a channel. Go to the menu `RxDCS` or `RxCTCS`. Enter the menu option and press `* SCAN` button. A SCAN label will appear. Wait for a radio signal or press the PTT button on the other radio. When code is found the SCAN label will disappear, to save confirm the option with the `MENU` button. It doesn't matter on which of the two menu items you start the scan. Both DCS and CTCSS will always be found, and the menu entry will be changed to the correct one.
 
+
 ## 1750 Hz toneburst for repeater access
 
 When the `PTT` is pressed, the 1750 Hz can be activated by pressing [`Side button 2️⃣`](Button-functions#side-button-2%EF%B8%8F%E2%83%A3).
+
 
 ## Air Copy
 
@@ -150,7 +163,7 @@ Wait for 120 packets to be sent from the source to the target. You may see a few
 
 > [!WARNING]
 > 
-> **This modification is UNTESTED and is for RESEARCH PURPOSES ONLY, to explore the capabilities of the device and its chipset. DO NOT transmit on illegal frequencies. DO use a dummy load. The author(s) and contributor(s) of this repository are NOT liable for any damages, litigation, or other consequences of the misuse of this research firmware and do not accept any culpability. By installing any firmware from this repository, you accept full responsibility for any consequences that may arise and waive the right to pursue legal action against the author(s).**
+> This modification is UNTESTED and is for RESEARCH PURPOSES ONLY, to explore the capabilities of the device and its chipset. DO NOT transmit on illegal frequencies. DO use a dummy load. The author(s) and contributor(s) of this repository are NOT liable for any damages, litigation, or other consequences of the misuse of this research firmware and do not accept any culpability. By installing any firmware from this repository, you accept full responsibility for any consequences that may arise and waive the right to pursue legal action against the author(s).
 
 This option won't give you ability to transmit in any other modulation than FM, this is a hardware limitation. Switching to AM or SSB only switches AF audio output mode of a RF IC. It doesn't switch the whole IC into AM / SSB mode. This is for listening only. This firmware is also built with additional lock that blocks TX when AM or SSB is on.
 
@@ -176,9 +189,11 @@ As an example against using this for actual communications, consider the followi
 > 
 > (*) Amplification and attenuation approximately reported using the scale on the image, **not** from the authour of the measures.
 
+
 ## How to unlock TX on all bands
 
 1. Go to [hidden menu](Menu-operation#hidden-menu)
 1. Enter menu `F-Lock`
 1. Choose option `UNLOCK ALL`
 1. Repeat steps 2-3 **3 times**. Do it carefully, if you confirm any other option in the process counter will get zeroed and you will have to repeat that **3 times** more.
+

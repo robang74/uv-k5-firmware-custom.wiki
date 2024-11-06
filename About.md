@@ -5,16 +5,20 @@ This firmware is a fork of [Egzumer custom firmware](https://github.com/egzumer/
 All is a cloned and customized version of DualTachyon's open firmware found [here](https://github.com/DualTachyon/uv-k5-firmware) ... a cool achievement !
 
 > [!NOTE]
+>
 > About Chirp, as many others firmwares, you need to use a dedicated driver available on [this repository](https://github.com/armel/uv-k5-chirp-driver). 
 
 > [!WARNING]
+>
 > THIS FIRMWARE HAS NO REAL BRAIN. PLEASE USE YOUR OWN. Use this firmware at your own risk (entirely). There is absolutely no guarantee that it will work in any way shape or form on your radio(s), it may even brick your radio(s), in which case, you'd need to buy another radio.
 Anyway, have fun.
 
 > [!CAUTION]
+>
 > I recommend to backup your eeprom with [k5prog](https://github.com/sq5bpf/k5prog) before playing with alternative firmwares. It's a good reflex to have. 
 
-# Additional features
+
+## Additional features
 
 Here's a list of the changes I've made...
 
@@ -82,12 +86,12 @@ Here's a list of the changes I've made...
 * code refactoring and many memory optimization,
 * and more...
 
-# Some screenshots
+
+## Some screenshots
 
 |![DW Classic Smeter](images/DW_Classic_Classic.png)|![DW Tiny Smeter](images/DW_Classic_Tiny.png)|![DW Tiny GUI](images/DW_Tiny_Tiny.png)|
 |:--:|:--:|:--:|
-| Dual Watch / Classic Smeter |  Dual Watch / Tiny Smeter | Dual Watch / Tiny Smeter & GUI|
-
+| Dual Watch / Classic Smeter | Dual Watch / Tiny Smeter | Dual Watch / Tiny Smeter & GUI |
 |![DW Tiny ScanRange](images/DW_Tiny_ScanRange.png)|![MO Classic](images/MO_Classic_Classic.png)|![FM](images/FM.png)|
-|:--:|:--:|:--:|
 | Dual Watch / ScanRange | Main Only / Classic Smeter | FM Broadcast |
+

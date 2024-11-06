@@ -1,26 +1,34 @@
 body {
-  margin: 0 auto;
-  background-color: white;
-  font-family: "Arial";
-  color: #111111;
-  line-height: 1.5;
-  text-align: justify;
-  max-width: 1684px;
-  font-size: 12px;
-  padding: 12px;
+    margin: 0 0 0 0;
+    background-color: white;
+    font-family: "Arial";
+    color: #111111;
+    line-height: 1.5;
+    text-align: justify;
+    max-width: 1684px;
+    font-size: 11px;
 }
 
 img {
-  width: 100%;
-  height: auto;
+    width: 100%;
+    height: auto;
 }
 
 code {
-  color: #000000;
-  background: #eeeeff; 
-  font-family: Monospace;
-  text-align: justify;
-  font-size: 12px;
-  padding: 2px;
+    color: #000000;
+    background: #eeeeff; 
+    font-family: Monospace;
+    text-align: justify;
+    font-size: 11px;
+    padding: 2px;
 }
 
+table {
+    padding: 2px;
+    table-layout: fixed;
+}
+
+td {
+    width: 25%;
+    text-align: justify;
+}

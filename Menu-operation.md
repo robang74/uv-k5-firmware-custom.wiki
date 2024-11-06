@@ -1,3 +1,5 @@
+# Menu operation
+
 The menu can be accessed with the `M` button _(short press)_.
 
 Once in the main menu, the menu items will be displayed on the left-hand side of the screen. The currently selected menu item will be highlighted and current value for that menu item will be shown on the right. Also, at the bottom left side a number of the menu item will be shown, ranging from 01 to the highest number. 
@@ -10,9 +12,11 @@ Once the menu item is selected, pressing the `UP` and `DOWN` arrow buttons will 
 
 ![Menu](images/Menu.png)
 
+
 ## Main menu
 
 > [!NOTE]
+> 
 > Not all these function are available on all the firmwares. In fact, each of any firmware available is a subset of these list.
 
 The number in front of the menu-item-description is a **_menu item number_** that can be used for quick selection
@@ -124,7 +128,8 @@ The number in front of the menu-item-description is a **_menu item number_** tha
 1. `SetTmr` - sets if RX and TX timers are displayed or not
 1. `SetOff` - sets the delay before the transceiver goes into deep sleep (OFF or 1 minute to 2 hours)
 1. `SetNFM` - sets Narrow FM to Narrow or Narrower
-  
+
+
 ## Hidden menu
 
 Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1️⃣` while turning on the radio and than Release All Keys.
@@ -145,3 +150,4 @@ Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1️⃣` while turning 
 1. `Reset` - resets radio configuration settings
    * `VFO` - removes only channel settings
    * `ALL` - resets all radio settings
+

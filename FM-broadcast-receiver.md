@@ -1,8 +1,10 @@
-The radio is capable of receiving broadcast FM from 76 to 108 MHz. For this it uses a separate chip (BK1080). RDS is not supported.
+# FM broadcast receiver
 
-_During broadcast reception the active VFO still has priority. This means that any reception on the active VFO will temporarily disable broadcast reception and the radio switches to VFO reception. At the end of VFO reception the radio switches back to broadcast._
+The radio is capable of receiving broadcast FM from 76 to 108 MHz. For this it uses a separate chip (BK1080). RDS is not supported. During broadcast reception the active VFO still has priority. This means that any reception on the active VFO will temporarily disable broadcast reception and the radio switches to VFO reception. 
 
 ![FM](images/FM-receiver.png)
+
+At the end of VFO reception the radio switches back to broadcast.
 
 
 ## Basic operations
@@ -14,6 +16,7 @@ _During broadcast reception the active VFO still has priority. This means that a
 ### Set a frequency in FM-VFO mode
 
 Simply typing a frequency sets it to receive. Resolution is 100 kHz so entering 929 would tune to 92.9 MHz. Use arrow keys to change in 100 kHz steps.
+
 ### Store in memory from FM-VFO mode
 
 Pressing `M` in VFO mode allows to store the current  frequency in a memory channel. Use arrow keys to select memory, confirm with `M`. There are 20 memories available.
@@ -26,6 +29,7 @@ In MR-mode entering `01`.. `20` selects a memory channel. Use `UP/DOWN` to step 
 
 In MR-mode pressing `M` allows to delete that memory channel.
 
+
 ## Scanning for stations from FM-VFO
 
 ### Auto scan
@@ -37,10 +41,16 @@ The radio scans for stations and stores the first 20 stations in memory. Scannin
 
 Short press `* Scan` starts manual scan. The radio scans from the current frequency up until a station is received. You can continue scanning in any direction using arrow keys. `Exit` stops scanmode.
 
-#3 Button functions
+<span style="page-break-after: never;"><p></br></p></span>
+
+<span style="page-break-after: never;"><p></br></p></span>
+
+## 3 Button functions
 
 * `1 BAND` - switch bands (frequency ranges)
 * `3 VFO/MR` - switch frequency/memory mode
 * `* SCAN`
     * short press - start single scan
     * long press - start auto scan (all memory channels will be deleted and replaced with scan result)
+
+

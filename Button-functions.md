@@ -1,4 +1,7 @@
+# Button Functions
+
 Buttons have functions assigned to them, these functions can be activated by either pressing `F #` button first, then the function button (I will call it `F+` call). The other method is by long pressing the function button alone without `F #`. Most buttons replicate the `F+` with long press, but some buttons might have assigned different functions for `F+` and long press.
+
 
 ## Front keypad
 
@@ -87,6 +90,7 @@ Buttons have functions assigned to them, these functions can be activated by eit
 * short press - toggles function option
 * long press - turns on/off key lock all the keys of the Front keypad
 
+
 ## Side buttons
 
 ### `PTT`
@@ -112,6 +116,7 @@ Buttons have functions assigned to them, these functions can be activated by eit
 * this button can also be used to send tone 1750Hz by holding it together with `PTT` button
 * `F+` - decreases the Step value in VFO mode
 
+
 ## External key/microphone
 
 ### `PTT`
@@ -120,6 +125,7 @@ Buttons have functions assigned to them, these functions can be activated by eit
 * The `PTT on the external microphone` works differently than the `internal PTT` (side) button.
     * When pressing the PTT, the TX waits until no RX signal is received (_observed with Radio-PCB revision V1.4 and OK with V1.6_). Works well when pressing the _internal PTT_.
     * A DTMF-tone (`key-press`) or 1750Hz-tone (`function button`) is cut off within a second. Works well when pressing the _internal PTT_.
+
 
 ## Custom button functions
 

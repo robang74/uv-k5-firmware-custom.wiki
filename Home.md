@@ -1,4 +1,6 @@
-**Welcome to the uv-k5-firmware-custom wiki mantained by** [robang74](https://github.com/robang74).
+# Welcome
+
+Welcome to the uv-k5-firmware-custom wiki mantained by [robang74](https://github.com/robang74).
 
 > [!NOTE]
 > 
@@ -9,11 +11,12 @@
 
 The initial version of this wiki has been copied from the [armel wiki](https://github.com/armel/uv-k5-firmware-custom/wiki).
 
+
 ## Manual
 
 All the stuff in this wiki can be download in a PDF format as a manual:
 
-* [manual.pdf](manual.pdf) (2024.11.06)
+* [manual.pdf](manual.pdf) (2024.11.07)
 
 The manual is not regularly updated but kept aligned about major changes.
 
