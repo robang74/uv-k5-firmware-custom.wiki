@@ -1,11 +1,11 @@
-# Welcome 
-
 **Welcome to the uv-k5-firmware-custom wiki mantained by** [robang74](https://github.com/robang74).
 
-Please note that the experimental firmware fork hosted on robang74 github 
-repository might not completely follow this wiki instruction when it comes 
-with the UV-K5 menu, especially when mods about the menu have been enabled
-(usually enabled by default).
+> [!NOTE]
+> 
+> Please note that the experimental firmware fork hosted on `robang74` github 
+> repository might not completely follow this wiki instruction when it comes 
+> with the UV-K5 menu, especially when mods about the menu have been enabled
+> (usually enabled by default).
 
 The initial version of this wiki has been copied from the [armel wiki](https://github.com/armel/uv-k5-firmware-custom/wiki).
 
@@ -25,10 +25,10 @@ major GNU/Linux distributions.
 
 ## Chapters
 
-* [About this firmware](./About)
-* [Radio operation](./Radio-operation)
-* [Menu](./Menu)
-* [Button functions](./Button-functions)
-* [Spectrum analyzer](./Spectrum-analyzer)
-* [FM broadcast radio receiver](./FM-broadcast-radio-receiver)
-* [Flashing the firmware](./Flashing-the-firmware)
+* [About this firmware](About)
+* [Radio operation](Radio-operation)
+* [Menu operation](Menu-operation)
+* [Button functions](Button-functions)
+* [Spectrum analyzer](Spectrum-analyzer)
+* [FM broadcast receiver](FM-broadcast-receiver)
+* [Flashing the firmware](Flashing-the-firmware)
