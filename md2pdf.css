@@ -1,0 +1,26 @@
+body {
+  margin: 0 auto;
+  background-color: white;
+  font-family: "Arial";
+  color: #111111;
+  line-height: 1.5;
+  text-align: justify;
+  max-width: 1684px;
+  font-size: 12px;
+  padding: 12px;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+code {
+  color: #000000;
+  background: #eeeeff; 
+  font-family: Monospace;
+  text-align: justify;
+  font-size: 12px;
+  padding: 2px;
+}
+

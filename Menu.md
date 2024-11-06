@@ -10,7 +10,7 @@ Once the desired menu item is highlighted, pressing the `M` button will enter in
 
 Once the menu item is selected, pressing the `UP` and `DOWN` arrow buttons will adjust the setting for that menu item. To confirm the selection, press the `M` button. To cancel the selection, press the `EXIT` key.
 
-<img src="https://github.com/armel/uv-k5-firmware-custom/blob/main/images/Menu.png" width=256 />
+<img src="https://github.com/robang74/uv-k5-firmware-custom/blob/main/images/Menu.png" width=256 />
 
 # Main menu
 
@@ -136,7 +136,7 @@ Hidden menu is activated by holding `PTT` + `SIDE BUTTON 1️⃣` while turning 
     * (137-174, 400-430)
     * (137-174, 400-438)
     * DISABLE ALL - disables TX on all frequencies
-    * UNLOCK ALL - enables TX on all bands (it has additional lock, read a wiki on [how to turn that on](https://github.com/armel/uv-k5-firmware-custom/wiki/Radio-operation#tx-on-all-bands))
+    * UNLOCK ALL - enables TX on all bands (it has additional lock, read a wiki on [how to turn that on](https://github.com/robang74/uv-k5-firmware-custom/wiki/Radio-operation#tx-on-all-bands))
 1. `350 En` - enables RX on 350MHz
 1. `BatCal` - battery calibration, measure the voltage on the back of the radio, and adjust the value in the menu accordingly
 1. `BatTyp` - battery type, 1600mAh, 2200mAh and 3500mAh battery has very different discharge curve, this is used to calculate battery level percentage

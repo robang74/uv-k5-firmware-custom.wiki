@@ -31,7 +31,7 @@ Buttons have functions assigned to them, these functions can be activated by eit
 * `F+` - turns on spectrum analyzer
 * long press
    * in **channel mode** - toggles scan lists that the selected channel is assigned to. You will see `I` and `II` symbols changing on the right side of the channel label
-   * in **frequency mode** - activates [scan range function](https://github.com/armel/uv-k5-firmware-custom/wiki/Radio-operation#scan-frequency-range-function)
+   * in **frequency mode** - activates [scan range function](https://github.com/robang74/uv-k5-firmware-custom/wiki/Radio-operation#scan-frequency-range-function)
 ## `6 H/M/L`
 * `F+` - toggles power levels for current channel
 * long press - same
@@ -52,7 +52,7 @@ Buttons have functions assigned to them, these functions can be activated by eit
 * `F+` - turns on CTCSS scanner for current frequency
 * long press
    * in **channel mode** - turns on channel scanner
-   * in **frequency mode** - turns on frequency scanner (can use [scan range feature](https://github.com/armel/uv-k5-firmware-custom/wiki/Radio-operation#scan-frequency-range-function)). 
+   * in **frequency mode** - turns on frequency scanner (can use [scan range feature](https://github.com/robang74/uv-k5-firmware-custom/wiki/Radio-operation#scan-frequency-range-function)). 
 * When pressed while channel scan is in progress toggles scan lists 1/2/ALL
 ## `F # 🗝`
 * short press - toggles function option

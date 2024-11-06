@@ -2,7 +2,7 @@
 Press `F` + `5 NOAA` to turn on the **Spectrum analyzer**.<br>
 The current VFO/Memory frequency will be the **_center frequency_** of the spectrum sweep
 
-<img src="https://github.com/armel/uv-k5-firmware-custom/blob/main/images/Spectrum.png" width=256 />
+<img src="https://github.com/robang74/uv-k5-firmware-custom/blob/main/images/Spectrum.png" width=256 />
 
 Spectrum analyzer can also be used with [**ScnRng** mode](./Radio-operation#scan-frequency-range-function)<br>
 NOTE: in this mode blacklist is limited to 15 frequecies
@@ -22,7 +22,7 @@ NOTE: in this mode blacklist is limited to 15 frequecies
 * `PTT` - switches screen to _**detail monitoring**_ of last received frequency (_see below_)
 
 # Detail Monitor screen
-<img src="https://github.com/armel/uv-k5-firmware-custom/blob/main/images/Spectrum_LNA.png" width=256 />
+<img src="https://github.com/robang74/uv-k5-firmware-custom/blob/main/images/Spectrum_LNA.png" width=256 />
 
 ##  Button functions
 * `M` - Scrolls through the parameters displayed at the bottom of the screen which can be adjusted with `UP` and `DOWN` buttons

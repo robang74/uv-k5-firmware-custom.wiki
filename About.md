@@ -5,7 +5,7 @@ This firmware is a fork of [Egzumer custom firmware](https://github.com/egzumer/
 All is a cloned and customized version of DualTachyon's open firmware found [here](https://github.com/DualTachyon/uv-k5-firmware) ... a cool achievement !
 
 > [!NOTE]
-> About Chirp, as many others firmwares, you need to use a dedicated driver available on [this repository](https://github.com/armel/uv-k5-chirp-driver). 
+> About Chirp, as many others firmwares, you need to use a dedicated driver available on [this repository](https://github.com/robang74/uv-k5-chirp-driver). 
 
 > [!WARNING]
 > THIS FIRMWARE HAS NO REAL BRAIN. PLEASE USE YOUR OWN. Use this firmware at your own risk (entirely). There is absolutely no guarantee that it will work in any way shape or form on your radio(s), it may even brick your radio(s), in which case, you'd need to buy another radio.
@@ -84,10 +84,10 @@ Here's a list of the changes I've made...
 
 # Some screenshots
 
-|![DW Classic Smeter](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/DW_Classic_Classic.png)|![DW Tiny Smeter](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/DW_Classic_Tiny.png)|![DW Tiny GUI](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/DW_Tiny_Tiny.png)|
+|![DW Classic Smeter](https://github.com/robang74/uv-k5-firmware-custom/blob/main/images/DW_Classic_Classic.png)|![DW Tiny Smeter](https://github.com/robang74/uv-k5-firmware-custom/blob/main/images/DW_Classic_Tiny.png)|![DW Tiny GUI](https://github.com/robang74/uv-k5-firmware-custom/blob/main/images/DW_Tiny_Tiny.png)|
 |:--:|:--:|:--:|
 | Dual Watch / Classic Smeter |  Dual Watch / Tiny Smeter | Dual Watch / Tiny Smeter & GUI|
 
-|![DW Tiny ScanRange](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/DW_Tiny_ScanRange.png)|![MO Classic](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/MO_Classic_Classic.png)|![FM](https://github.com/armel/uv-k5-firmware-custom/blob/main/images/FM.png)|
+|![DW Tiny ScanRange](https://github.com/robang74/uv-k5-firmware-custom/blob/main/images/DW_Tiny_ScanRange.png)|![MO Classic](https://github.com/robang74/uv-k5-firmware-custom/blob/main/images/MO_Classic_Classic.png)|![FM](https://github.com/robang74/uv-k5-firmware-custom/blob/main/images/FM.png)|
 |:--:|:--:|:--:|
 | Dual Watch / ScanRange | Main Only / Classic Smeter | FM Broadcast |
