@@ -1,4 +1,4 @@
-Welcome to the uv-k5-f4hwn-firmware wiki!
+Welcome to the uv-k5-firmware-custom wiki!
 
 # Other translations
 
