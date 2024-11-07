@@ -16,7 +16,7 @@ The initial version of this wiki has been copied from the [armel wiki](https://g
 
 All the stuff in this wiki can be download in a PDF format as a manual:
 
-* [manual.pdf](manual.pdf) (2024.11.07)
+* [manual.pdf](custom-firmware-manual.pdf) (2024.11.07)
 
 The manual is not regularly updated but kept aligned about major changes.
 
